@@ -1,6 +1,6 @@
 # Hi, I'm Vitor 👋
 
-**CTO & Tech Lead at Stations Cloud.** I lead the engineering team and still write code every day: APIs, mobile super-apps and desktop tooling in TypeScript.
+CTO & Tech Lead @ Stations Cloud I lead the engineering team and still write code every day: APIs, mobile super-apps and desktop tooling in TypeScript.
 
 - 🧭 **Leading:** architecture, code review and delivery across the Stations Cloud platform
 - 🛠️ **Hands-on:** Node.js APIs and microservices, React / React Native apps, Electron desktop apps, Docker and CI pipelines
